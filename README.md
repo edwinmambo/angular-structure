@@ -1,3 +1,5 @@
+> **Archived / Deprecated:** This Angular 15 starter has been superseded by [**edwinmambo/angular-starter**](https://github.com/edwinmambo/angular-starter) (Angular 22, Signals, Zoneless, Vitest, Yarn 4, ESLint, Stylelint, Prettier, SCSS, and AI/MCP context).
+
 # AngularStructure
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.1.4.
